@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>CommerceFlow: kom alla pengar fram?</title>
+<meta name="description" content="Se vilka köp som saknas mellan butiken, banken och bokföringen, och vad du ska göra åt det.">
+<meta property="og:title" content="CommerceFlow: kom alla pengar fram?"><meta property="og:description" content="Se vilka köp som saknas mellan butiken, banken och bokföringen, och vad du ska göra åt det."><meta property="og:type" content="website"><meta property="og:locale" content="sv_SE"><meta property="og:image" content="https://talisence.github.io/commerceflow/delning.png">
+<link rel="icon" href="ikon.svg"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="name" href="index.html">CommerceFlow<small>av TaliSence</small></a><nav aria-label="Sidor"><a href="index.html" aria-current=page>För butiker</a><a href="byra.html">För byråer</a><a href="presentation.html">Presentation</a></nav><a class="btn" href="mailto:kurs@talisence.se?subject=Visa%20CommerceFlow">Boka visning</a></div></header>
+<main>
+<div class="hero"><div class="wrap">
+<div class="intro"><h1>Kom alla pengar fram?</h1><div><p class="lead">CommerceFlow följer varje köp från butiken till banken och bokföringen. Saknas något ser du vilket köp det gäller och vad du ska göra.</p><div class="row"><a class="btn" href="mailto:kurs@talisence.se?subject=Visa%20CommerceFlow">Boka visning</a><a class="btn plain" href="https://talisence.github.io/commerceflow-lab/appen.html">Prova prototypen</a></div></div></div>
+<div class="trail" data-game>
+<h2>Ett av köpen saknas i utbetalningen. Hittar du det?</h2>
+<p>Här är åtta köp och en utbetalning. Avgifterna är redan dragna, men summan är ändå för låg.</p>
+<div class="ledgers"><div><h3>Köp i butiken</h3><ol class="buys"></ol></div><div class="gap" aria-hidden="true"><svg></svg></div><div><h3>I utbetalningen</h3><ol class="bank"></ol></div></div>
+<div class="sums"><div>Köp<b data-total></b></div><div>Avgifter<b data-fee></b></div><div>Till banken<b data-paid></b></div></div>
+<div class="verdict"><p role="status">Klicka på köpet som du tror saknas.</p><button class="btn" type="button">Visa svaret</button></div>
+</div>
+</div></div>
+<section class="white"><div class="wrap"><h2>Fel som är lätta att missa</h2><p class="lead">Pengarna passerar fyra ställen. CommerceFlow visar var det tog stopp.</p>
+<div class="faults"><div role="tablist" aria-label="Vanliga fel" aria-orientation="vertical"></div><div role="tabpanel" id="felpanel"></div></div></div></section>
+<section id="rakna"><div class="wrap"><h2>Lönar det sig för er?</h2><p class="lead">Vårt mål är att ni ska spara minst dubbelt så mycket som ni betalar. Dra i reglagen och se vad det kräver.</p>
+<div class="calc"><div><fieldset class="field"><legend>Er butik</legend><div class="pick"><label><input type="radio" name="paket" value="en" checked>En butik</label><label><input type="radio" name="paket" value="flera">Flera länder eller bolag</label></div></fieldset><div class="field"><label for="tid">Tid ni lägger på att stämma av per månad<output data-o="tid" for="tid"></output></label><input type="range" id="tid" name="tid" min="1" max="80" step="1" value="12"></div><div class="field"><label for="lon">Vad en timme kostar er<output data-o="lon" for="lon"></output></label><input type="range" id="lon" name="lon" min="250" max="900" step="25" value="400"></div></div><div class="answer"><p class="say" role="status"></p><div class="meter" aria-hidden="true"><i></i></div><p class="under"></p><dl><dt>Avstämningen kostar er i dag</dt><dd data-r="idag"></dd><dt>CommerceFlow per månad</dt><dd data-r="pris"></dd><dt>Dubbla värdet</dt><dd data-r="dubbel"></dd></dl><p class="fine">Det här är er egen uträkning, inte ett löfte. Vi har ännu inte mätt besparingen hos någon kund.</p></div></div></div></section>
+<section class="white" id="pris"><div class="wrap"><h2>Priser</h2><p class="lead">Testpriser för de första kunderna, exklusive moms. AI-hjälp är frivillig och betalas separat, med ett tak som ni själva bestämmer.</p><table class="prices"><tbody>
+<tr><th scope="row">En butik</th><td>En nätbutik med försäljning i ett land och ett bolag.</td><td class="kr">990 kr<small>per månad</small></td></tr>
+<tr><th scope="row">Flera länder eller bolag</th><td>Flera valutor, momssatser, butiker eller bolag.</td><td class="kr">3 990 kr<small>per månad</small></td></tr>
+<tr><th scope="row">Redovisningsbyrå</th><td>Fem anslutna kunder ingår. Varje kund till kostar 249 kr.</td><td class="kr">1 990 kr<small>per månad</small></td></tr>
+</tbody></table></div></section>
+<section><div class="wrap"><h2>Så långt har vi kommit</h2><p class="lead">CommerceFlow är en prototyp. Vi söker butiker som vill vara med och forma den färdiga tjänsten.</p><div class="two"><div><h3>Det här kan ni prova i dag</h3><ul><li>Läsa in filer från Shopify, PayPal och Fortnox</li><li>Följa ett köp från butiken till bokföringen</li><li>Se vad som är fel och vad ni ska göra</li><li>Se försäljning, valuta och moms per land</li></ul></div><div><h3>Det här bygger vi före start</h3><ul><li>Säker inloggning för varje kund</li><li>Åtskild lagring av kundernas uppgifter</li><li>Stöd för fler betaltjänster, till exempel Klarna</li><li>Direkta kopplingar, så att ni slipper filer</li></ul></div></div></div></section>
+<section class="white"><div class="wrap"><h2>Vanliga frågor</h2><div class="faq">
+<details><summary>Behöver vi byta bokföringsprogram?</summary><p>Nej. CommerceFlow läser uppgifter och visar vad som inte stämmer. Ni fortsätter att bokföra som i dag.</p></details>
+<details><summary>Ändrar CommerceFlow något i vår butik eller bokföring?</summary><p>Nej. Det är ni eller er redovisare som rättar felen.</p></details>
+<details><summary>Vi har redan en koppling till Fortnox. Behövs det här ändå?</summary><p>Kanske inte. En koppling för över uppgifter. CommerceFlow kontrollerar att pengarna och bokföringen går ihop efteråt. Stämmer allt redan utan extra arbete behöver ni oss inte.</p></details>
+<details><summary>Kan vi lägga in våra riktiga filer nu?</summary><p>Vänta med det. Prova med de påhittade filerna tills säker inloggning och avtal finns på plats.</p></details>
+<details><summary>Klarar ni Klarna?</summary><p>Inte ännu. Berätta gärna om ni använder Klarna, så vet vi vad som behövs mest.</p></details>
+</div></div></section>
+<section class="end"><div class="wrap"><h2>Se det med 20 minuter till övers</h2><p>Vi visar prototypen och frågar hur ni arbetar i dag. Ni behöver inte förbereda något.</p><div class="row"><a class="btn" href="mailto:kurs@talisence.se?subject=Visa%20CommerceFlow">Boka visning</a><a class="btn plain" href="presentation.html">Öppna presentationen</a></div></div></section>
+</main>
+<footer><div class="wrap"><p>CommerceFlow utvecklas av TaliSence AB, org.nr 559594-4991. <a href="https://talisence.se">talisence.se</a></p><p>Alla köp, kunder och belopp på sidan är påhittade. Shopify, PayPal och Fortnox är varumärken som tillhör respektive företag. TaliSence har inget samarbete med dem.</p></div></footer>
+<script src="app.js"></script>
+</body>
+</html>

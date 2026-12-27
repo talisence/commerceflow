@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>CommerceFlow för redovisningsbyråer</title>
+<meta name="description" content="Se vilka e-handelskunder som har något att lösa, och börja med den det gäller mest.">
+<meta property="og:title" content="CommerceFlow för redovisningsbyråer"><meta property="og:description" content="Se vilka e-handelskunder som har något att lösa, och börja med den det gäller mest."><meta property="og:type" content="website"><meta property="og:locale" content="sv_SE"><meta property="og:image" content="https://talisence.github.io/commerceflow/delning.png">
+<link rel="icon" href="ikon.svg"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="name" href="index.html">CommerceFlow<small>av TaliSence</small></a><nav aria-label="Sidor"><a href="index.html">För butiker</a><a href="byra.html" aria-current=page>För byråer</a><a href="presentation.html">Presentation</a></nav><a class="btn" href="mailto:kurs@talisence.se?subject=Visa%20CommerceFlow">Boka visning</a></div></header>
+<main>
+<div class="hero"><div class="wrap">
+<div class="intro"><h1>Vilken kund behöver er i dag?</h1><div><p class="lead">Se vilka e-handelskunder som har pengar som inte går ihop. Börja där det är viktigast och lämna resten i fred.</p><div class="row"><a class="btn" href="mailto:kurs@talisence.se?subject=CommerceFlow%20f%C3%B6r%20byr%C3%A5er">Boka visning</a></div></div></div>
+<div class="trail" data-clients><h2>Åtta kunder, fyra har något att lösa</h2><p>Så är byråvyn tänkt. Den är inte byggd ännu, och kunderna är påhittade. Klicka på en kund för att se vad som är fel.</p>
+<div class="swap" role="group" aria-label="Ordning"><button type="button" data-sort="0">I bokstavsordning</button><button type="button" data-sort="1">Störst belopp först</button></div><ul class="clients"></ul></div>
+</div></div>
+<section class="white"><div class="wrap"><h2>Vad varje fel betyder</h2><p class="lead">För varje fel visar CommerceFlow var pengarna tog stopp och vad nästa steg är.</p><div class="faults"><div role="tablist" aria-label="Vanliga fel" aria-orientation="vertical"></div><div role="tabpanel" id="felpanel"></div></div></div></section>
+<section id="rakna"><div class="wrap"><h2>Räkna på er byrå</h2><p class="lead">Fem kunder ingår i 1 990 kr per månad. Varje kund till kostar 249 kr. Priserna är testpriser exklusive moms.</p><div class="calc"><div><div class="field"><label for="kunder">E-handelskunder hos er<output data-o="kunder" for="kunder"></output></label><input type="range" id="kunder" name="kunder" min="1" max="60" step="1" value="15"></div><div class="field"><label for="tid">Tid ni lägger på att stämma av per månad<output data-o="tid" for="tid"></output></label><input type="range" id="tid" name="tid" min="1" max="200" step="1" value="40"></div><div class="field"><label for="lon">Vad en timme kostar er<output data-o="lon" for="lon"></output></label><input type="range" id="lon" name="lon" min="250" max="900" step="25" value="400"></div></div><div class="answer"><p class="say" role="status"></p><div class="meter" aria-hidden="true"><i></i></div><p class="under"></p><dl><dt>Avstämningen kostar er i dag</dt><dd data-r="idag"></dd><dt>CommerceFlow per månad</dt><dd data-r="pris"></dd><dt>Pris per ansluten kund</dt><dd data-r="per"></dd><dt>Dubbla värdet</dt><dd data-r="dubbel"></dd></dl><p class="fine">Det här är er egen uträkning, inte ett löfte. Vi har ännu inte mätt besparingen hos någon kund.</p></div></div></div></section>
+<section class="white"><div class="wrap"><h2>Så långt har vi kommit</h2><p class="lead">I dag kan ni prova prototypen med en påhittad butik. Byråvyn formar vi tillsammans med de första byråerna.</p><div class="two"><div><h3>Det här kan ni prova i dag</h3><ul><li>Läsa in filer från Shopify, PayPal och Fortnox</li><li>Följa ett köp från butiken till bokföringen</li><li>Se vad som är fel och vad ni ska göra</li><li>Se försäljning, valuta och moms per land</li></ul></div><div><h3>Det här bygger vi före start</h3><ul><li>Säker inloggning för varje kund</li><li>Åtskild lagring av kundernas uppgifter</li><li>Stöd för fler betaltjänster, till exempel Klarna</li><li>Direkta kopplingar, så att ni slipper filer</li></ul></div></div></div></section>
+<section class="end"><div class="wrap"><h2>Hjälp oss att bygga rätt</h2><p>Berätta hur ni stämmer av era e-handelskunder i dag. Vi visar prototypen på 20 minuter.</p><div class="row"><a class="btn" href="mailto:kurs@talisence.se?subject=CommerceFlow%20f%C3%B6r%20byr%C3%A5er">Boka visning</a><a class="btn plain" href="https://talisence.github.io/commerceflow-lab/appen.html">Prova prototypen</a></div></div></section>
+</main>
+<footer><div class="wrap"><p>CommerceFlow utvecklas av TaliSence AB, org.nr 559594-4991. <a href="https://talisence.se">talisence.se</a></p><p>Alla köp, kunder och belopp på sidan är påhittade. Shopify, PayPal och Fortnox är varumärken som tillhör respektive företag. TaliSence har inget samarbete med dem.</p></div></footer>
+<script src="app.js"></script>
+</body>
+</html>

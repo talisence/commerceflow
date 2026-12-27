@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>CommerceFlow: presentation för möten</title>
+<meta name="description" content="Nio bilder att visa i ett säljmöte, med uträkning på plats.">
+<meta property="og:title" content="CommerceFlow: presentation för möten"><meta property="og:description" content="Nio bilder att visa i ett säljmöte, med uträkning på plats."><meta property="og:type" content="website"><meta property="og:locale" content="sv_SE"><meta property="og:image" content="https://talisence.github.io/commerceflow/delning.png">
+<link rel="icon" href="ikon.svg"><link rel="stylesheet" href="style.css">
+</head>
+<body class="deck">
+<main><section class="slide dark" aria-label="Bild 1"><h1>Kom alla pengar fram?</h1><p class="lead">CommerceFlow följer varje köp från butiken till banken och bokföringen.</p></section>
+<section class="slide " aria-label="Bild 2"><h2>Hur vet ni i dag att allt stämmer?</h2><ul class="big"><li>Vem jämför utbetalningarna med köpen?</li><li>Hur lång tid tar det varje månad?</li><li>När hittade ni senast ett fel, och hur?</li></ul></section>
+<section class="slide " aria-label="Bild 3"><h2>Pengarna passerar fyra ställen</h2><ul class="stations"><li>Köp</li><li>Betalning</li><li class="bad">Bank</li><li class="after">Bokföring</li></ul><p class="lead">Varje ställe har sin egen lista. När ett belopp saknas måste någon leta i alla.</p></section>
+<section class="slide " aria-label="Bild 4"><div class="trail" data-game>
+<h2>Hittar ni köpet som saknas?</h2>
+<p>Åtta köp och en utbetalning. Avgifterna är redan dragna.</p>
+<div class="ledgers"><div><h3>Köp i butiken</h3><ol class="buys"></ol></div><div class="gap" aria-hidden="true"><svg></svg></div><div><h3>I utbetalningen</h3><ol class="bank"></ol></div></div>
+<div class="sums"><div>Köp<b data-total></b></div><div>Avgifter<b data-fee></b></div><div>Till banken<b data-paid></b></div></div>
+<div class="verdict"><p role="status">Klicka på köpet som du tror saknas.</p><button class="btn" type="button">Visa svaret</button></div>
+</div></section>
+<section class="slide " aria-label="Bild 5"><h2>Ni får veta vad som är fel och vad ni ska göra</h2><ol class="big"><li>Lägg in filer från Shopify, PayPal och Fortnox.</li><li>CommerceFlow följer varje köp hela vägen.</li><li>Ni ser en sak i taget, med tydliga steg.</li></ol><p class="lead">CommerceFlow ändrar inget i butiken eller bokföringen.</p></section>
+<section class="slide " aria-label="Bild 6"><h2>Lönar det sig för er?</h2><div class="calc"><div><fieldset class="field"><legend>Er butik</legend><div class="pick"><label><input type="radio" name="paket" value="en" checked>En butik</label><label><input type="radio" name="paket" value="flera">Flera länder eller bolag</label></div></fieldset><div class="field"><label for="tid">Tid ni lägger på att stämma av per månad<output data-o="tid" for="tid"></output></label><input type="range" id="tid" name="tid" min="1" max="80" step="1" value="12"></div><div class="field"><label for="lon">Vad en timme kostar er<output data-o="lon" for="lon"></output></label><input type="range" id="lon" name="lon" min="250" max="900" step="25" value="400"></div></div><div class="answer"><p class="say" role="status"></p><div class="meter" aria-hidden="true"><i></i></div><p class="under"></p><dl><dt>Avstämningen kostar er i dag</dt><dd data-r="idag"></dd><dt>CommerceFlow per månad</dt><dd data-r="pris"></dd><dt>Dubbla värdet</dt><dd data-r="dubbel"></dd></dl><p class="fine">Det här är er egen uträkning, inte ett löfte. Vi har ännu inte mätt besparingen hos någon kund.</p></div></div></section>
+<section class="slide " aria-label="Bild 7"><h2>Testpriser för de första kunderna</h2><table class="prices"><tbody>
+<tr><th scope="row">En butik</th><td>En nätbutik med försäljning i ett land och ett bolag.</td><td class="kr">990 kr<small>per månad</small></td></tr>
+<tr><th scope="row">Flera länder eller bolag</th><td>Flera valutor, momssatser, butiker eller bolag.</td><td class="kr">3 990 kr<small>per månad</small></td></tr>
+<tr><th scope="row">Redovisningsbyrå</th><td>Fem anslutna kunder ingår. Varje kund till kostar 249 kr.</td><td class="kr">1 990 kr<small>per månad</small></td></tr>
+</tbody></table><p class="lead">Exklusive moms. AI-hjälp är frivillig och betalas separat.</p></section>
+<section class="slide " aria-label="Bild 8"><h2>Så kan vi komma i gång</h2><ol class="big"><li>Vi mäter er tid och era fel under en månad.</li><li>Ni testar med avtal och säker inloggning på plats.</li><li>Varje månad ser ni vad ni sparat och vad ni betalat.</li></ol><p class="lead">CommerceFlow är en prototyp i dag. Säker inloggning och direkta kopplingar byggs före start.</p></section>
+<section class="slide dark" aria-label="Bild 9"><h2>Vad skulle ni vilja se först?</h2><p class="lead">Boka nästa möte på kurs@talisence.se.</p><div class="row end"><a class="btn" href="mailto:kurs@talisence.se?subject=CommerceFlow%20n%C3%A4sta%20m%C3%B6te">Boka nästa möte</a></div></section>
+</main><div class="bar"><a class="name" href="index.html">CommerceFlow<small>av TaliSence</small></a><span id="pos" class="num" role="status"></span><button class="btn plain full" id="full" type="button">Helskärm</button><button class="btn plain" id="prev" type="button">Bakåt</button><button class="btn" id="next" type="button">Nästa</button></div>
+<script src="app.js"></script>
+</body>
+</html>
