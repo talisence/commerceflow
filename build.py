@@ -52,12 +52,12 @@ index=head('CommerceFlow: kom alla pengar fram?','Se vilka köp som saknas mella
 <section id="rakna"><div class="wrap"><h2>Lönar det sig för er?</h2><p class="lead">Vårt mål är att ni ska spara minst dubbelt så mycket som ni betalar. Dra i reglagen och se vad det kräver.</p>
 {calc()}</div></section>
 <section class="white" id="pris"><div class="wrap"><h2>Priser</h2><p class="lead">Testpriser för de första kunderna, exklusive moms. AI-hjälp är frivillig och betalas separat, med ett tak som ni själva bestämmer.</p>{PRICES}</div></section>
-<section><div class="wrap"><h2>Så långt har vi kommit</h2><p class="lead">CommerceFlow är en prototyp. Vi söker butiker som vill vara med och forma den färdiga tjänsten.</p>{NOWNEXT}</div></section>
+<section><div class="wrap"><h2>Så långt har vi kommit</h2><p class="lead">CommerceFlow är en prototyp. Just nu formar vi tjänsten tillsammans med en pilotkund och tar inte in fler. Ni kan prova med påhittade köp redan i dag.</p>{NOWNEXT}</div></section>
 <section class="white"><div class="wrap"><h2>Vanliga frågor</h2><div class="faq">
 <details><summary>Behöver vi byta bokföringsprogram?</summary><p>Nej. CommerceFlow läser uppgifter och visar vad som inte stämmer. Ni fortsätter att bokföra som i dag.</p></details>
 <details><summary>Ändrar CommerceFlow något i vår butik eller bokföring?</summary><p>Nej. Det är ni eller er redovisare som rättar felen.</p></details>
 <details><summary>Vi har redan en koppling till Fortnox. Behövs det här ändå?</summary><p>Kanske inte. En koppling för över uppgifter. CommerceFlow kontrollerar att pengarna och bokföringen går ihop efteråt. Stämmer allt redan utan extra arbete behöver ni oss inte.</p></details>
-<details><summary>Kan vi lägga in våra riktiga filer nu?</summary><p>Vänta med det. Prova med de påhittade filerna tills säker inloggning och avtal finns på plats.</p></details>
+<details><summary>Kan vi lägga in våra riktiga filer nu?</summary><p>Nej, inte ännu. Riktiga filer provas bara av vår pilotkund, efter ett skriftligt ja från företaget. Prova med de påhittade filerna tills säker inloggning och avtal finns på plats.</p></details>
 <details><summary>Klarar ni Klarna?</summary><p>Inte ännu. Berätta gärna om ni använder Klarna, så vet vi vad som behövs mest.</p></details>
 </div></div></section>
 <section class="end"><div class="wrap"><h2>Se det med 20 minuter till övers</h2><p>Vi visar prototypen och frågar hur ni arbetar i dag. Ni behöver inte förbereda något.</p><div class="row"><a class="btn" href="{MAIL}Visa%20CommerceFlow">Boka visning</a><a class="btn plain" href="presentation.html">Öppna presentationen</a></div></div></section>
