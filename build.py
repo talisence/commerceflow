@@ -39,7 +39,7 @@ def calc(byra=False,h=12):
     return f'''<div class="calc"><div>{l}</div><div class="answer"><p class="say" role="status"></p><div class="meter" aria-hidden="true"><i></i></div><p class="under"></p><dl><dt>Avstämningen kostar er i dag</dt><dd data-r="idag"></dd><dt>CommerceFlow per månad</dt><dd data-r="pris"></dd>{per}<dt>Dubbla värdet</dt><dd data-r="dubbel"></dd></dl><p class="fine">Det här är er egen uträkning, inte ett löfte. Vi har ännu inte mätt besparingen hos någon kund.</p></div></div>'''
 PRICES='''<table class="prices"><tbody>
 <tr><th scope="row">En butik</th><td>En nätbutik med försäljning i ett land och ett bolag.</td><td class="kr">990 kr<small>per månad</small></td></tr>
-<tr><th scope="row">Flera länder eller bolag</th><td>Flera valutor, momssatser, butiker eller bolag.</td><td class="kr">3 990 kr<small>per månad</small></td></tr>
+<tr><th scope="row">Flera länder eller bolag</th><td>Flera länder, valutor, butiker eller bolag.</td><td class="kr">3 990 kr<small>per månad</small></td></tr>
 <tr><th scope="row">Redovisningsbyrå</th><td>Fem anslutna kunder ingår. Varje kund till kostar 249 kr.</td><td class="kr">1 990 kr<small>per månad</small></td></tr>
 </tbody></table>'''
 NOWNEXT='''<div class="two"><div><h3>Det här kan ni prova i dag</h3><ul><li>Läsa in filer från Shopify, PayPal och Fortnox</li><li>Följa ett köp från butiken till bokföringen</li><li>Se vad som är fel och vad ni ska göra</li><li>Se försäljning, valuta och moms per land</li></ul></div><div><h3>Det här bygger vi före start</h3><ul><li>Säker inloggning för varje kund</li><li>Åtskild lagring av kundernas uppgifter</li><li>Stöd för fler betaltjänster, till exempel Klarna</li><li>Direkta kopplingar, så att ni slipper filer</li></ul></div></div>'''
